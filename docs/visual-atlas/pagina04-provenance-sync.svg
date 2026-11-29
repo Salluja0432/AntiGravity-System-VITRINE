@@ -79,7 +79,7 @@
     <!-- Dropbox cloud and local package -->
     <g id="dropbox-cloud-local-package-card">
       <rect x="435" y="231" width="560" height="142" rx="8" fill="#18283E" stroke="#477DB6" stroke-width="1.2"/>
-      <text x="455" y="257" fill="#8CC4FF" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Dropbox Cloud &amp; Local Package</text>
+      <text x="455" y="257" fill="#8CC4FF" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Cloud &amp; Local Snapshot Package</text>
       <text x="455" y="281" fill="#E2E8F0" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">Local snapshot package/ (v0.2.0)</text>
 
       <rect x="455" y="296" width="225" height="48" rx="5" fill="#202F44" stroke="#3E5C7A" stroke-width="0.8"/>
