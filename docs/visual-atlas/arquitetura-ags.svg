@@ -723,9 +723,9 @@
       </text>
     </g>
 
-    <!-- Dropbox snapshot -->
+    <!-- Distribution snapshot -->
 
-    <g id="source-dropbox">
+    <g id="source-snapshot">
       <rect x="1065" y="397" width="315" height="111" rx="8"
             fill="#1C2637" stroke="#526B8B" stroke-width="1"/>
 
