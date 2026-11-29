@@ -16,7 +16,7 @@ A GitHub Actions run executed the validator directly from this public repository
 - **Semantic negative cases:** 7/7 rejected
 - **All negative cases:** 18/18 rejected
 
-See the [successful GitHub Actions run](https://github.com/Salluja0432/AntiGravity-System-VITRINE/actions/runs/46268111997). The run also uploaded a machine-readable JSON output artifact, retained by GitHub for 30 days: [download validation output](https://github.com/Salluja0432/AntiGravity-System-VITRINE/actions/runs/46268111997/artifacts/15312624300).
+See the [successful GitHub Actions run](https://github.com/Salluja0432/AntiGravity-System-VITRINE/actions/runs/46268111997). The run also uploaded a machine-readable JSON output artifact, retained by GitHub for 30 days: [download validation output](https://github.com/Salluja0432/AntiGravity-System-VITRINE/actions/runs/46268111997/artifacts/15312408921).
 
 The workflow runs for pushes and pull requests that change the contract package, this validation document, or the workflow itself. It can also be started manually from GitHub Actions.
 
