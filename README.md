@@ -8,7 +8,7 @@ AG-S began during the development of an earlier software project with a practica
 
 That question led to an exploration of what different clients and tools actually make possible. The project gradually evolved into a proposed federated coordination system: a way to organize project context, tasks, handoffs, permissions, decisions, and evidence while each project keeps authority over its own code, data, and canonical records.
 
-AG-S is an early-stage project. Its integrated workflow has so far been exercised only in the author's local desktop environment. This repository is a curated public snapshot, not a mirror of the complete private workspace or a production-ready platform.
+AG-S is an early-stage project. Its integrated workflow has so far been exercised only in the author's local desktop environment. The canonical working repository is `Salluja0432/AntiGravity-System` (private); this repository is a curated public edition, not a mirror of the complete private workspace or a production-ready platform.
 
 ## What AG-S explores
 
@@ -68,7 +68,7 @@ See [the visual atlas guide](docs/DESIGN_CONCEPTS.md) for the purpose and limita
 - Shared-record contract v0.1.0 using JSON Schema Draft 2020-12.
 - Seven schema documents: a shared envelope and six record types.
 - Seven synthetic example records.
-- A reproducible Python validator and its recorded validation report.
+- A reproducible Python validator and machine-readable validation output.
 - Versioning, provenance, security, and change-control guidance.
 
 The contract covers project profiles, tasks, agent capabilities, MCP server metadata, artifact manifests, and evidence. It is an initial interoperability foundation, not a complete runtime.
@@ -79,9 +79,11 @@ Start with the [contract overview](contracts/v0.1.0/README.md) and [validation n
 
 AG-S is an early-stage research and engineering project. The integrated workflow has so far been exercised only on the author's local desktop. This public edition is documentation- and contract-focused; it is not a hosted platform, generally available coordination service, or production agent runtime.
 
-The diagrams are conceptual. This snapshot does not establish general compatibility across AI clients, clean-environment reproducibility of the integrated workflow, or multi-user deployment. The recorded contract-validation report is historical and predates this repository export; rerun the validator here before treating it as a fresh result.
+The diagrams are conceptual. This snapshot does not establish general compatibility across AI clients, clean-environment reproducibility of the integrated workflow, or multi-user deployment.
 
-No verified third-party adopters, downstream dependency counts, or package-download metrics are claimed.
+The shared-record contract validator was run from this public snapshot in GitHub Actions on 2026-11-29. The run passed all seven schema checks, all seven synthetic examples, and all 18 negative tests. This validates the contract package only; it does not validate the integrated AG-S workflow or a production service. See the [run and detailed results](docs/VALIDATION.md).
+
+No verified third-party adopters, downstream dependency counts, package-download metrics, or external contributor metrics are claimed.
 
 ## Repository map
 
