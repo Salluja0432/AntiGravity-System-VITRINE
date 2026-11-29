@@ -708,7 +708,7 @@
             fill="#A7C8BC"
             font-size="10"
             font-family="Inter, Arial, sans-serif">
-        Governance · Decisions · Operations/
+        Policies · Decisions · Audit Records
       </text>
 
       <rect x="1082" y="348" width="111" height="17" rx="4"
@@ -736,7 +736,7 @@
             font-size="13"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        DROPBOX SNAPSHOT
+        DISTRIBUTION SNAPSHOT
       </text>
 
       <text x="1082" y="456"
