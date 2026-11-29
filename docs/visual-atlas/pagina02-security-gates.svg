@@ -1,0 +1,1011 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1440"
+     height="900"
+     viewBox="0 0 1440 900">
+
+  <title>AG-S Runtime Execution &amp; Security Gates</title>
+  <desc>
+    Página 02 do Atlas Visual do AntiGravity System.
+    Representa a verificação inicial de integridade, o isolamento
+    do workspace, os portões de segurança P-01 a P-04 e a produção
+    de evidências e registros operacionais auditáveis.
+  </desc>
+
+  <defs>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10"
+            refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#55A6FF"/>
+    </marker>
+
+    <marker id="arrow-green" markerWidth="10" markerHeight="10"
+            refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#45D6A0"/>
+    </marker>
+
+    <marker id="arrow-muted" markerWidth="10" markerHeight="10"
+            refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#64748B"/>
+    </marker>
+
+    <marker id="arrow-orange" markerWidth="10" markerHeight="10"
+            refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#F2A65A"/>
+    </marker>
+  </defs>
+
+  <!-- ====================================================== -->
+  <!-- BACKGROUND                                             -->
+  <!-- ====================================================== -->
+
+  <g id="background">
+    <rect x="0" y="0" width="1440" height="900" fill="#0B1120"/>
+    <rect x="0" y="0" width="1440" height="900"
+          fill="none" stroke="#1E293B" stroke-width="2"/>
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- HEADER                                                 -->
+  <!-- ====================================================== -->
+
+  <g id="header">
+
+    <text x="48" y="52"
+          fill="#F1F5F9"
+          font-size="29"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      AG-S Runtime Execution &amp; Security Gates
+    </text>
+
+    <text x="49" y="81"
+          fill="#94A3B8"
+          font-size="14"
+          font-family="Inter, Arial, sans-serif">
+      SANDBOX ISOLATION · INTEGRITY VERIFICATION · EXPLICIT PERMISSION BOUNDARIES
+    </text>
+
+    <rect x="1202" y="35" width="192" height="34" rx="7"
+          fill="#142A27"
+          stroke="#287A60"
+          stroke-width="1"/>
+
+    <circle cx="1220" cy="52" r="5" fill="#45D6A0"/>
+
+    <text x="1233" y="57"
+          fill="#73E2B8"
+          font-size="11"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      PAGE 02 · SECURITY MODEL
+    </text>
+
+    <line x1="40" y1="126" x2="1400" y2="126"
+          stroke="#263449" stroke-width="1"/>
+
+    <text x="49" y="108"
+          fill="#64748B"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      WINDOWS / ANTIGRAVITY RUNTIME · PRE-FLIGHT → PERMISSION GATES → AUDITABLE EVIDENCE
+    </text>
+
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- COLUMN 01: PRE-FLIGHT & INTEGRITY CHECK                -->
+  <!-- ====================================================== -->
+
+  <g id="preflight-column">
+
+    <rect x="40" y="151" width="350" height="620" rx="12"
+          fill="#111C2E"
+          stroke="#334155"
+          stroke-width="1.5"/>
+
+    <text x="60" y="183"
+          fill="#E2E8F0"
+          font-size="16"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      01 / PRE-FLIGHT
+    </text>
+
+    <text x="60" y="205"
+          fill="#94A3B8"
+          font-size="11"
+          font-family="Inter, Arial, sans-serif">
+      INTEGRITY · SCOPE · CREDENTIALS
+    </text>
+
+    <!-- Local Snapshot Verification -->
+
+    <g id="preflight-snapshot-verification">
+
+      <rect x="60" y="231" width="310" height="145" rx="8"
+            fill="#172B2B"
+            stroke="#45A88B"
+            stroke-width="1.2"/>
+
+      <text x="77" y="256"
+            fill="#73E2B8"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Local Snapshot Verification
+      </text>
+
+      <rect x="260" y="239" width="94" height="22" rx="5"
+            fill="#1E5746"/>
+
+      <text x="271" y="254"
+            fill="#73E2B8"
+            font-size="9"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        0 MISMATCHES
+      </text>
+
+      <text x="77" y="285"
+            fill="#E2E8F0"
+            font-size="11"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Dropbox / ANTIGRAVITY-SYSTEM
+      </text>
+
+      <text x="77" y="305"
+            fill="#A7C8BC"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Snapshot version v0.2.0
+      </text>
+
+      <line x1="77" y1="317" x2="350" y2="317"
+            stroke="#315B4E" stroke-width="1"/>
+
+      <text x="77" y="338"
+            fill="#E2E8F0"
+            font-size="11"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        33 files checked · 32 hashes
+      </text>
+
+      <text x="77" y="358"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        SHA256SUMS.txt · Integrity verification
+      </text>
+
+    </g>
+
+    <!-- Scoped Workspace Root -->
+
+    <g id="preflight-scoped-workspace">
+
+      <rect x="60" y="396" width="310" height="132" rx="8"
+            fill="#18283E"
+            stroke="#477DB6"
+            stroke-width="1.2"/>
+
+      <text x="77" y="422"
+            fill="#8CC4FF"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Scoped Workspace Root
+      </text>
+
+      <text x="77" y="450"
+            fill="#E2E8F0"
+            font-size="11"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        AG-S-Workspace/
+      </text>
+
+      <text x="77" y="472"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Internal workspace folder only
+      </text>
+
+      <text x="77" y="491"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Mounted inside the Antigravity project
+      </text>
+
+      <rect x="77" y="501" width="181" height="18" rx="4"
+            fill="#253A53"/>
+
+      <text x="87" y="514"
+            fill="#8CC4FF"
+            font-size="9"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        SCOPED ROOT ONLY
+      </text>
+
+    </g>
+
+    <!-- Credential Isolation -->
+
+    <g id="preflight-credential-isolation">
+
+      <rect x="60" y="548" width="310" height="184" rx="8"
+            fill="#18283E"
+            stroke="#477DB6"
+            stroke-width="1.2"/>
+
+      <text x="77" y="574"
+            fill="#8CC4FF"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Credential Isolation
+      </text>
+
+      <text x="77" y="598"
+            fill="#E2E8F0"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        GitHub Fine-Grained Tokens
+      </text>
+
+      <text x="77" y="618"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Separate Read-Only credentials per host
+      </text>
+
+      <rect x="77" y="633" width="276" height="34" rx="5"
+            fill="#202F44"
+            stroke="#3E5C7A"
+            stroke-width="0.8"/>
+
+      <circle cx="91" cy="650" r="4" fill="#55A6FF"/>
+
+      <text x="103" y="654"
+            fill="#C4D7F0"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        AG-S-Antigravity-ReadOnly
+      </text>
+
+      <rect x="77" y="675" width="276" height="34" rx="5"
+            fill="#202F44"
+            stroke="#3E5C7A"
+            stroke-width="0.8"/>
+
+      <circle cx="91" cy="692" r="4" fill="#55A6FF"/>
+
+      <text x="103" y="696"
+            fill="#C4D7F0"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        AG-S-Claude-ReadOnly
+      </text>
+
+      <text x="77" y="724"
+            fill="#64748B"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        Host isolation · No shared write credential
+      </text>
+
+    </g>
+
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- COLUMN 02: SANDBOX PERMISSION GATES                    -->
+  <!-- ====================================================== -->
+
+  <g id="security-gates-column">
+
+    <rect x="415" y="151" width="600" height="620" rx="12"
+          fill="#111C2E"
+          stroke="#3A638D"
+          stroke-width="1.5"/>
+
+    <text x="435" y="183"
+          fill="#E2E8F0"
+          font-size="16"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      02 / SANDBOX PERMISSION GATES
+    </text>
+
+    <text x="435" y="205"
+          fill="#94A3B8"
+          font-size="11"
+          font-family="Inter, Arial, sans-serif">
+      RUNTIME ACCESS MATRIX · P-01 TO P-04
+    </text>
+
+    <!-- P-01 File Reads -->
+
+    <g id="gate-p01-file-reads">
+
+      <rect x="435" y="231" width="560" height="105" rx="8"
+            fill="#142A27"
+            stroke="#287A60"
+            stroke-width="1.2"/>
+
+      <circle cx="463" cy="257" r="14" fill="#1E5746"/>
+
+      <text x="453" y="261"
+            fill="#73E2B8"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        01
+      </text>
+
+      <text x="489" y="255"
+            fill="#73E2B8"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        GATE P-01
+      </text>
+
+      <text x="489" y="279"
+            fill="#F1F5F9"
+            font-size="14"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        File Reads (AG-S Root)
+      </text>
+
+      <text x="489" y="307"
+            fill="#A7C8BC"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Smoke test: 5 files read · Missing path detected
+      </text>
+
+      <rect x="889" y="247" width="84" height="28" rx="6"
+            fill="#1E5746"/>
+
+      <text x="911" y="266"
+            fill="#73E2B8"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        ALLOW
+      </text>
+
+      <text x="889" y="297"
+            fill="#73E2B8"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        READ-ONLY SCOPE
+      </text>
+
+    </g>
+
+    <!-- P-02 File Writes -->
+
+    <g id="gate-p02-file-writes">
+
+      <rect x="435" y="360" width="560" height="105" rx="8"
+            fill="#2B2027"
+            stroke="#8B4C5B"
+            stroke-width="1.2"/>
+
+      <circle cx="463" cy="386" r="14" fill="#713444"/>
+
+      <text x="453" y="390"
+            fill="#F0A3B2"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        02
+      </text>
+
+      <text x="489" y="384"
+            fill="#F0A3B2"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        GATE P-02
+      </text>
+
+      <text x="489" y="408"
+            fill="#F1F5F9"
+            font-size="14"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        File Writes (Real Project Root)
+      </text>
+
+      <text x="489" y="436"
+            fill="#C9AAB2"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Strict block against direct project modifications
+      </text>
+
+      <rect x="889" y="376" width="84" height="28" rx="6"
+            fill="#713444"/>
+
+      <text x="907" y="395"
+            fill="#F0A3B2"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        DENY
+      </text>
+
+      <text x="889" y="426"
+            fill="#F0A3B2"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        BLOCKED
+      </text>
+
+    </g>
+
+    <!-- P-03 Windows Terminal -->
+
+    <g id="gate-p03-windows-terminal">
+
+      <rect x="435" y="489" width="560" height="105" rx="8"
+            fill="#2B281E"
+            stroke="#A9783F"
+            stroke-width="1.2"/>
+
+      <circle cx="463" cy="515" r="14" fill="#624D2A"/>
+
+      <text x="453" y="519"
+            fill="#F2B66D"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        03
+      </text>
+
+      <text x="489" y="513"
+            fill="#F2B66D"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        GATE P-03
+      </text>
+
+      <text x="489" y="537"
+            fill="#F1F5F9"
+            font-size="14"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Windows Terminal / PowerShell
+      </text>
+
+      <text x="489" y="565"
+            fill="#C9B69E"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Execution blocked until manual confirmation
+      </text>
+
+      <rect x="889" y="505" width="84" height="28" rx="6"
+            fill="#624D2A"/>
+
+      <text x="913" y="524"
+            fill="#FFD39A"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        ASK
+      </text>
+
+      <text x="889" y="555"
+            fill="#F2B66D"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        MANUAL GATE
+      </text>
+
+    </g>
+
+    <!-- P-04 MCP Tool Call -->
+
+    <g id="gate-p04-mcp-tool-call">
+
+      <rect x="435" y="618" width="560" height="125" rx="8"
+            fill="#20283A"
+            stroke="#A9783F"
+            stroke-width="1.2"/>
+
+      <circle cx="463" cy="644" r="14" fill="#624D2A"/>
+
+      <text x="453" y="648"
+            fill="#FFD39A"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        04
+      </text>
+
+      <text x="489" y="642"
+            fill="#F2B66D"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        GATE P-04
+      </text>
+
+      <text x="489" y="665"
+            fill="#F1F5F9"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        MCP Tool Call (ag-s-p04-probe / GitHub)
+      </text>
+
+      <rect x="889" y="631" width="84" height="25" rx="5"
+            fill="#624D2A"/>
+
+      <text x="913" y="648"
+            fill="#FFD39A"
+            font-size="11"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        ASK
+      </text>
+
+      <!-- Human decision dialog -->
+
+      <rect x="489" y="679" width="319" height="48" rx="6"
+            fill="#111C2E"
+            stroke="#64748B"
+            stroke-width="1"/>
+
+      <text x="501" y="697"
+            fill="#94A3B8"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        HUMAN DECISION / MCP ASK
+      </text>
+
+      <text x="501" y="716"
+            fill="#E2E8F0"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        "No, tell the agent what to do"
+      </text>
+
+      <rect x="822" y="680" width="151" height="45" rx="6"
+            fill="#1E5746"/>
+
+      <circle cx="840" cy="702" r="5" fill="#73E2B8"/>
+
+      <text x="852" y="699"
+            fill="#73E2B8"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        P-04 PASS
+      </text>
+
+      <text x="852" y="713"
+            fill="#A7C8BC"
+            font-size="8"
+            font-family="Inter, Arial, sans-serif">
+        SAFE DENIAL
+      </text>
+
+    </g>
+
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- COLUMN 03: EVIDENCE & AUDIT TRAIL                      -->
+  <!-- ====================================================== -->
+
+  <g id="evidence-column">
+
+    <rect x="1040" y="151" width="360" height="620" rx="12"
+          fill="#111C2E"
+          stroke="#3E806F"
+          stroke-width="1.5"/>
+
+    <text x="1060" y="183"
+          fill="#E2E8F0"
+          font-size="16"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      03 / EVIDENCE &amp; AUDIT
+    </text>
+
+    <text x="1060" y="205"
+          fill="#94A3B8"
+          font-size="11"
+          font-family="Inter, Arial, sans-serif">
+      EXECUTION OUTPUT · VERIFICATION · RECORD
+    </text>
+
+    <!-- Agent Self-Report -->
+
+    <g id="evidence-agent-self-report">
+
+      <rect x="1060" y="231" width="320" height="145" rx="8"
+            fill="#2B281E"
+            stroke="#A9783F"
+            stroke-width="1.2"/>
+
+      <text x="1078" y="258"
+            fill="#F2B66D"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Agent Self-Report
+      </text>
+
+      <text x="1078" y="283"
+            fill="#E2E8F0"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Agent-reported execution results
+      </text>
+
+      <line x1="1078" y1="297" x2="1362" y2="297"
+            stroke="#6B5434" stroke-width="1"/>
+
+      <rect x="1078" y="311" width="284" height="45" rx="5"
+            fill="#624D2A"/>
+
+      <circle cx="1094" cy="333" r="5" fill="#F2B66D"/>
+
+      <text x="1107" y="330"
+            fill="#FFD39A"
+            font-size="9"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        TREATED AS EVIDENCE,
+      </text>
+
+      <text x="1107" y="344"
+            fill="#FFD39A"
+            font-size="9"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        NOT PROOF
+      </text>
+
+    </g>
+
+    <!-- Ephemeral Config Cleanup -->
+
+    <g id="evidence-ephemeral-config-cleanup">
+
+      <rect x="1060" y="402" width="320" height="145" rx="8"
+            fill="#172B2B"
+            stroke="#45A88B"
+            stroke-width="1.2"/>
+
+      <text x="1078" y="429"
+            fill="#73E2B8"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Ephemeral Config Cleanup
+      </text>
+
+      <text x="1078" y="455"
+            fill="#E2E8F0"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Temporary configuration removed:
+      </text>
+
+      <text x="1078" y="476"
+            fill="#A7C8BC"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        .agents/mcp_config.json
+      </text>
+
+      <line x1="1078" y1="490" x2="1362" y2="490"
+            stroke="#315B4E" stroke-width="1"/>
+
+      <circle cx="1088" cy="515" r="5" fill="#45D6A0"/>
+
+      <text x="1101" y="519"
+            fill="#73E2B8"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        REMOVAL VERIFIED
+      </text>
+
+      <text x="1078" y="537"
+            fill="#94A3B8"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        Global configuration preserved intact
+      </text>
+
+    </g>
+
+    <!-- Operational Record -->
+
+    <g id="evidence-operational-record">
+
+      <rect x="1060" y="573" width="320" height="159" rx="8"
+            fill="#18283E"
+            stroke="#477DB6"
+            stroke-width="1.2"/>
+
+      <text x="1078" y="600"
+            fill="#8CC4FF"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Operational Record
+      </text>
+
+      <text x="1078" y="625"
+            fill="#E2E8F0"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Dated execution record saved in:
+      </text>
+
+      <rect x="1078" y="640" width="284" height="61" rx="5"
+            fill="#111C2E"
+            stroke="#3E5C7A"
+            stroke-width="0.8"/>
+
+      <text x="1090" y="659"
+            fill="#8CC4FF"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        operations/
+      </text>
+
+      <text x="1090" y="679"
+            fill="#C4D7F0"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        2026-11-22-p04-cleanup-
+      </text>
+
+      <text x="1090" y="693"
+            fill="#C4D7F0"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        verification-001.md
+      </text>
+
+      <text x="1078" y="719"
+            fill="#94A3B8"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        Evidence preserved for future audit
+      </text>
+
+    </g>
+
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- FLOW: PRE-FLIGHT TO SECURITY GATES                     -->
+  <!-- ====================================================== -->
+
+  <g id="flow-preflight-to-gates">
+
+    <line x1="390" y1="285" x2="435" y2="285"
+          stroke="#55A6FF"
+          stroke-width="2"
+          marker-end="url(#arrow-blue)"/>
+
+    <text x="394" y="271"
+          fill="#8CC4FF"
+          font-size="8"
+          font-family="Inter, Arial, sans-serif">
+      VERIFIED
+    </text>
+
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- FLOW: SEQUENTIAL SECURITY GATES                        -->
+  <!-- ====================================================== -->
+
+  <g id="flow-sequential-gates">
+
+    <line x1="715" y1="336" x2="715" y2="360"
+          stroke="#55A6FF"
+          stroke-width="2"
+          marker-end="url(#arrow-blue)"/>
+
+    <line x1="715" y1="465" x2="715" y2="489"
+          stroke="#F2A65A"
+          stroke-width="2"
+          marker-end="url(#arrow-orange)"/>
+
+    <line x1="715" y1="594" x2="715" y2="618"
+          stroke="#F2A65A"
+          stroke-width="2"
+          marker-end="url(#arrow-orange)"/>
+
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- FLOW: P-04 TO EVIDENCE                                 -->
+  <!-- ====================================================== -->
+
+  <g id="flow-gates-to-evidence">
+
+    <line x1="995" y1="681" x2="1027" y2="681"
+          stroke="#45D6A0"
+          stroke-width="2"/>
+
+    <line x1="1027" y1="681" x2="1027" y2="303"
+          stroke="#45D6A0"
+          stroke-width="2"/>
+
+    <line x1="1027" y1="303" x2="1060" y2="303"
+          stroke="#45D6A0"
+          stroke-width="2"
+          marker-end="url(#arrow-green)"/>
+
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- FLOW: EVIDENCE CHAIN                                   -->
+  <!-- ====================================================== -->
+
+  <g id="flow-evidence-chain">
+
+    <line x1="1220" y1="376" x2="1220" y2="402"
+          stroke="#64748B"
+          stroke-width="1.5"
+          marker-end="url(#arrow-muted)"/>
+
+    <line x1="1220" y1="547" x2="1220" y2="573"
+          stroke="#64748B"
+          stroke-width="1.5"
+          marker-end="url(#arrow-muted)"/>
+
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- FOOTER LEGEND                                          -->
+  <!-- ====================================================== -->
+
+  <g id="legend">
+
+    <line x1="40" y1="798" x2="1400" y2="798"
+          stroke="#263449"
+          stroke-width="1"/>
+
+    <text x="48" y="829"
+          fill="#64748B"
+          font-size="10"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      SECURITY LEGEND
+    </text>
+
+    <!-- ALLOW -->
+
+    <rect x="160" y="814" width="54" height="21" rx="4"
+          fill="#1E5746"/>
+
+    <text x="169" y="828"
+          fill="#73E2B8"
+          font-size="9"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      ALLOW
+    </text>
+
+    <text x="222" y="829"
+          fill="#94A3B8"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      Permitted within scope
+    </text>
+
+    <!-- DENY -->
+
+    <rect x="385" y="814" width="49" height="21" rx="4"
+          fill="#713444"/>
+
+    <text x="393" y="828"
+          fill="#F0A3B2"
+          font-size="9"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      DENY
+    </text>
+
+    <text x="442" y="829"
+          fill="#94A3B8"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      Explicitly blocked
+    </text>
+
+    <!-- ASK -->
+
+    <rect x="590" y="814" width="45" height="21" rx="4"
+          fill="#624D2A"/>
+
+    <text x="601" y="828"
+          fill="#FFD39A"
+          font-size="9"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      ASK
+    </text>
+
+    <text x="643" y="829"
+          fill="#94A3B8"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      Manual confirmation required
+    </text>
+
+    <!-- PASS -->
+
+    <rect x="860" y="814" width="48" height="21" rx="4"
+          fill="#1E5746"/>
+
+    <text x="870" y="828"
+          fill="#73E2B8"
+          font-size="9"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      PASS
+    </text>
+
+    <text x="916" y="829"
+          fill="#94A3B8"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      Gate behavior validated
+    </text>
+
+    <!-- HUMAN DECISION -->
+
+    <circle cx="1123" cy="824" r="5" fill="#F2A65A"/>
+
+    <text x="1136" y="829"
+          fill="#94A3B8"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      Human authority
+    </text>
+
+    <text x="48" y="868"
+          fill="#475569"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      AG-S v0.2.0 · Runtime Security Model · Evidence is auditable; agent self-report alone is not proof.
+    </text>
+
+    <text x="1390" y="868"
+          text-anchor="end"
+          fill="#475569"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      ATLAS VISUAL · PAGE 02
+    </text>
+
+  </g>
+
+</svg>
+
