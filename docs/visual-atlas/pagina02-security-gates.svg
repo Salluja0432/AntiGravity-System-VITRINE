@@ -87,7 +87,7 @@
           fill="#64748B"
           font-size="10"
           font-family="Inter, Arial, sans-serif">
-      WINDOWS / ANTIGRAVITY RUNTIME · PRE-FLIGHT → PERMISSION GATES → AUDITABLE EVIDENCE
+      LOCAL HOST RUNTIME · PRE-FLIGHT → PERMISSION GATES → AUDITABLE EVIDENCE
     </text>
 
   </g>
@@ -169,7 +169,7 @@
             font-size="11"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        33 files checked · 32 hashes
+        Manifest integrity check
       </text>
 
       <text x="77" y="358"
@@ -485,7 +485,7 @@
             font-size="14"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        Windows Terminal / PowerShell
+        Local Shell / Command Execution
       </text>
 
       <text x="489" y="565"
@@ -547,7 +547,7 @@
             font-size="12"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        MCP Tool Call (ag-s-p04-probe / GitHub)
+        MCP Tool Call (Scoped Repository Probe)
       </text>
 
       <rect x="889" y="631" width="84" height="25" rx="5"
