@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
   <title>AG-S Source-of-Truth Topology &amp; Provenance</title>
-  <desc>Page 04 of the AntiGravity System Visual Atlas. Separates canonical GitHub repositories from frozen Dropbox snapshots and depicts read provenance, staged proposals, and explicit human-reviewed promotion.</desc>
+  <desc>Page 04 of the AntiGravity System Visual Atlas. Separates canonical GitHub repositories from frozen local snapshots and depicts read provenance, staged proposals, and explicit human-reviewed promotion.</desc>
   <defs>
     <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#55A6FF"/></marker>
     <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#45D6A0"/></marker>
@@ -76,8 +76,8 @@
     <text x="435" y="183" fill="#E2E8F0" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif">02 / LOCAL &amp; CLOUD SNAPSHOT BOUNDARY</text>
     <text x="435" y="205" fill="#94A3B8" font-size="11" font-family="Inter, Arial, sans-serif">DISTRIBUTION COPY · FROZEN PACKAGE · NO LIVE REPOSITORY SYNC</text>
 
-    <!-- Dropbox cloud and local package -->
-    <g id="dropbox-cloud-local-package-card">
+    <!-- Cloud and local snapshot package -->
+    <g id="cloud-local-snapshot-card">
       <rect x="435" y="231" width="560" height="142" rx="8" fill="#18283E" stroke="#477DB6" stroke-width="1.2"/>
       <text x="455" y="257" fill="#8CC4FF" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Cloud &amp; Local Snapshot Package</text>
       <text x="455" y="281" fill="#E2E8F0" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">Local snapshot package/ (v0.2.0)</text>
@@ -103,7 +103,7 @@
       <rect x="435" y="413" width="560" height="145" rx="8" fill="#2B2027" stroke="#8B4C5B" stroke-width="1.2"/>
       <rect x="455" y="430" width="245" height="24" rx="5" fill="#713444"/>
       <text x="469" y="447" fill="#F0A3B2" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">NO AUTOMATIC TWO-WAY SYNC</text>
-      <text x="455" y="480" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">Zero bidirectional GitHub &lt;-&gt; Dropbox sync</text>
+      <text x="455" y="480" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">Zero automatic two-way repository-to-snapshot sync</text>
       <text x="455" y="504" fill="#C9AAB2" font-size="10" font-family="Inter, Arial, sans-serif">Zero distributed locking or automatic conflict resolution</text>
       <text x="455" y="528" fill="#F0A3B2" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">GitHub commits do NOT auto-appear in local v0.2.0</text>
       <text x="455" y="547" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">Boundary is intentional: no live mirroring or implied synchronization.</text>
