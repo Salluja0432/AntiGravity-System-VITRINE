@@ -453,7 +453,7 @@
 
     </g>
 
-    <!-- P-03 Windows Terminal -->
+    <!-- P-03 shell command execution -->
 
     <g id="gate-p03-windows-terminal">
 
@@ -712,7 +712,7 @@
             font-size="10"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        temporary/mcp_config.json
+        temporary/runtime-config.json
       </text>
 
       <line x1="1078" y1="490" x2="1362" y2="490"
