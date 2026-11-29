@@ -13,7 +13,7 @@
 - Includes seven synthetic examples, a pinned Python validator, and validation report.
 - Keeps decision narratives and agent handoffs in Markdown.
 
-The earlier `contracts/draft-0.1.0/` directory is retained unchanged as historical draft/evidence. Canonical records must use the adopted `contracts/v0.1.0/` schemas.
+The earlier draft directory is not included in this curated public snapshot. The adopted `contracts/v0.1.0/` package is the contract baseline distributed here.
 
 ## Versioning policy
 
