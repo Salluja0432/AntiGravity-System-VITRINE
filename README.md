@@ -8,7 +8,7 @@ AG-S began during the development of an earlier software project with a practica
 
 That question led to an exploration of what different clients and tools actually make possible. The project gradually evolved into a proposed federated coordination system: a way to organize project context, tasks, handoffs, permissions, decisions, and evidence while each project keeps authority over its own code, data, and canonical records.
 
-AG-S is an early-stage project. Its integrated workflow has so far been exercised only in the author's local desktop environment. The canonical working repository is `Salluja0432/AntiGravity-System` (private); this repository is a curated public edition, not a mirror of the complete private workspace or a production-ready platform.
+AG-S is an early-stage project. Its integrated workflow has so far been exercised only in the author's local development environment. The complete canonical working environment is maintained separately and is not published here. This repository is a curated public edition, not a mirror of private working materials or a production-ready platform.
 
 ## What AG-S explores
 
@@ -77,7 +77,7 @@ Start with the [contract overview](contracts/v0.1.0/README.md) and [validation n
 
 ## Maturity and limitations
 
-AG-S is an early-stage research and engineering project. The integrated workflow has so far been exercised only on the author's local desktop. This public edition is documentation- and contract-focused; it is not a hosted platform, generally available coordination service, or production agent runtime.
+AG-S is an early-stage research and engineering project. The integrated workflow has so far been exercised only on the author's local development environment. This public edition is documentation- and contract-focused; it is not a hosted platform, generally available coordination service, or production agent runtime.
 
 The diagrams are conceptual. This snapshot does not establish general compatibility across AI clients, clean-environment reproducibility of the integrated workflow, or multi-user deployment.
 

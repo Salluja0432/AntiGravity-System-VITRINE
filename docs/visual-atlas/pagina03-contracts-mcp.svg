@@ -36,7 +36,7 @@
       <text x="77" y="256" fill="#73E2B8" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Adopted Decision</text>
       <rect x="249" y="239" width="105" height="22" rx="5" fill="#1E5746"/>
       <text x="258" y="254" fill="#73E2B8" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">ADOPTED v0.1.0</text>
-      <text x="77" y="284" fill="#F1F5F9" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">AGS-DEC-2026-001</text>
+      <text x="77" y="284" fill="#F1F5F9" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">AGS-DEC-EXAMPLE-001</text>
       <line x1="77" y1="298" x2="353" y2="298" stroke="#315B4E" stroke-width="1"/>
       <text x="77" y="321" fill="#A7C8BC" font-size="10" font-family="Inter, Arial, sans-serif">Stateless file-based model</text>
       <text x="77" y="342" fill="#A7C8BC" font-size="10" font-family="Inter, Arial, sans-serif">No active database service</text>
@@ -91,7 +91,7 @@
       <text x="469" y="326" fill="#E2E8F0" font-size="11" font-family="Inter, Arial, sans-serif">task_id</text>
       <rect x="718" y="306" width="255" height="31" rx="5" fill="#1A3732" stroke="#315B4E" stroke-width="0.8"/>
       <text x="732" y="326" fill="#E2E8F0" font-size="11" font-family="Inter, Arial, sans-serif">project_scope</text>
-      <text x="855" y="326" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">Brainrot Farm</text>
+      <text x="855" y="326" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">Example project</text>
 
       <rect x="455" y="347" width="250" height="31" rx="5" fill="#1A3732" stroke="#315B4E" stroke-width="0.8"/>
       <text x="469" y="367" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">criterion_evidence_refs</text>

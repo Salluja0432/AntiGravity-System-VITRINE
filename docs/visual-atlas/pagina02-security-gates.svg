@@ -87,7 +87,7 @@
           fill="#64748B"
           font-size="10"
           font-family="Inter, Arial, sans-serif">
-      WINDOWS / ANTIGRAVITY RUNTIME · PRE-FLIGHT → PERMISSION GATES → AUDITABLE EVIDENCE
+      LOCAL HOST RUNTIME · PRE-FLIGHT → PERMISSION GATES → AUDITABLE EVIDENCE
     </text>
 
   </g>
@@ -151,7 +151,7 @@
             font-size="11"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        Dropbox / ANTIGRAVITY-SYSTEM
+        Local snapshot package
       </text>
 
       <text x="77" y="305"
@@ -169,7 +169,7 @@
             font-size="11"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        33 files checked · 32 hashes
+        Manifest integrity check
       </text>
 
       <text x="77" y="358"
@@ -203,7 +203,7 @@
             font-size="11"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        AG-S-Workspace/
+        Scoped workspace/
       </text>
 
       <text x="77" y="472"
@@ -275,7 +275,7 @@
             fill="#C4D7F0"
             font-size="10"
             font-family="Inter, Arial, sans-serif">
-        AG-S-Antigravity-ReadOnly
+        Host A · Read-Only
       </text>
 
       <rect x="77" y="675" width="276" height="34" rx="5"
@@ -289,7 +289,7 @@
             fill="#C4D7F0"
             font-size="10"
             font-family="Inter, Arial, sans-serif">
-        AG-S-Claude-ReadOnly
+        Host B · Read-Only
       </text>
 
       <text x="77" y="724"
@@ -453,7 +453,7 @@
 
     </g>
 
-    <!-- P-03 Windows Terminal -->
+    <!-- P-03 shell command execution -->
 
     <g id="gate-p03-windows-terminal">
 
@@ -485,7 +485,7 @@
             font-size="14"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        Windows Terminal / PowerShell
+        Local Shell / Command Execution
       </text>
 
       <text x="489" y="565"
@@ -547,7 +547,7 @@
             font-size="12"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        MCP Tool Call (ag-s-p04-probe / GitHub)
+        MCP Tool Call (Scoped Repository Probe)
       </text>
 
       <rect x="889" y="631" width="84" height="25" rx="5"
@@ -712,7 +712,7 @@
             font-size="10"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        .agents/mcp_config.json
+        temporary/runtime-config.json
       </text>
 
       <line x1="1078" y1="490" x2="1362" y2="490"
@@ -771,21 +771,21 @@
             font-size="10"
             font-weight="700"
             font-family="Inter, Arial, sans-serif">
-        operations/
+        audit-records/
       </text>
 
       <text x="1090" y="679"
             fill="#C4D7F0"
             font-size="9"
             font-family="Inter, Arial, sans-serif">
-        2026-11-22-p04-cleanup-
+        sample-cleanup-
       </text>
 
       <text x="1090" y="693"
             fill="#C4D7F0"
             font-size="9"
             font-family="Inter, Arial, sans-serif">
-        verification-001.md
+        verification-record.md
       </text>
 
       <text x="1078" y="719"
