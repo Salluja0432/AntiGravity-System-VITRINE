@@ -18,7 +18,7 @@ The work evolved into an exploration of context exchange, tool capabilities, per
 - Seven synthetic examples and a reproducible Python validator.
 - Historical contract validation: 7/7 schema meta-checks passed, 7/7 examples passed, and 18/18 negative cases were rejected.
 - A public GitHub Actions workflow that installs the pinned dependency and runs the validator on relevant pushes and pull requests.
-- First successful validation run from this public snapshot on 2026-11-29: 7/7 schemas, 7/7 examples, and 18/18 negative cases passed. See [the workflow run](https://github.com/Salluja0432/AntiGravity-System-VITRINE/actions/runs/46267833826).
+- First successful validation run from this public snapshot on 2026-11-29: 7/7 schemas, 7/7 examples, and 18/18 negative cases passed. See [the workflow run](https://github.com/Salluja0432/AntiGravity-System-VITRINE/actions/runs/46268111997).
 - Immutable versioning and evidence/provenance rules documented for future changes.
 - Apache License 2.0 adopted for the material contained in this public AG-S snapshot; see [license scope](../LICENSE_STATUS.md).
 
