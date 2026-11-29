@@ -7,7 +7,7 @@
 
 AG-S originated during development of an earlier software project. Its starting question was whether multiple AI chatbots and development tools could be used from a more unified environment, sharing relevant context, folders, and files while reducing constant switching between applications.
 
-The work evolved into an exploration of context exchange, tool capabilities, permissions, provenance, and human-governed coordination. The integrated workflow has so far been exercised only in the author's local desktop environment.
+The work evolved into an exploration of context exchange, tool capabilities, permissions, provenance, and human-governed coordination. The integrated workflow has so far been exercised only in the author's local desktop environment. The canonical working repository remains private; this repository is a deliberately curated public edition.
 
 ## Completed and recorded
 
@@ -16,13 +16,14 @@ The work evolved into an exploration of context exchange, tool capabilities, per
 - Shared-record contract v0.1.0 formally adopted on 2026-11-22.
 - Seven JSON Schema documents covering the shared envelope and six record types.
 - Seven synthetic examples and a reproducible Python validator.
-- A recorded validation run: 7/7 schema meta-checks passed, 7/7 examples passed, and 18/18 negative cases were rejected.
+- Historical contract validation: 7/7 schema meta-checks passed, 7/7 examples passed, and 18/18 negative cases were rejected.
+- A public GitHub Actions workflow that installs the pinned dependency and runs the validator on relevant pushes and pull requests.
+- First successful validation run from this public snapshot on 2026-11-29: 7/7 schemas, 7/7 examples, and 18/18 negative cases passed. See [the workflow run](https://github.com/Salluja0432/AntiGravity-System-VITRINE/actions/runs/46267833826).
 - Immutable versioning and evidence/provenance rules documented for future changes.
 - Apache License 2.0 adopted for the material contained in this public AG-S snapshot; see [license scope](../LICENSE_STATUS.md).
 
 ## In progress / next steps
 
-- Re-run validation from this public snapshot and add a reproducible CI workflow.
 - Expand synthetic interoperability and security tests.
 - Document adapter interfaces without implying that a host-specific integration is a general AG-S runtime.
 - Test setup and selected workflows in a clean environment beyond the original desktop.
