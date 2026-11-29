@@ -1,0 +1,90 @@
+{
+  "recorded_on": "2026-11-22",
+  "status": "ADOPTED_VALIDATED_V0.1.0",
+  "validator": {
+    "name": "Python jsonschema",
+    "version": "4.26.0",
+    "dialect": "JSON Schema Draft 2020-12"
+  },
+  "source": "Seven schemas, seven synthetic records, and the artifact fixture were read back from Salluja0432/AntiGravity-System main; all 15 files matched their exact Git blob object hashes byte-for-byte before validation.",
+  "schema_meta_validation": {
+    "checked": 7,
+    "passed": 7
+  },
+  "sample_validation": {
+    "checked": 7,
+    "passed": 7
+  },
+  "negative_tests": {
+    "structural": {
+      "checked": 11,
+      "rejected": 11
+    },
+    "semantic": {
+      "checked": 7,
+      "rejected": 7
+    },
+    "total": {
+      "checked": 18,
+      "rejected": 18
+    }
+  },
+  "positive_semantic_checks": [
+    "project id consistency",
+    "artifact manifest id consistency",
+    "evidence id consistency",
+    "fixture byte size",
+    "fixture SHA-256",
+    "MCP server endpoint/transport compatibility",
+    "protocol revision date format",
+    "criterion IDs are unique within each task",
+    "MET criteria carry criterion-level evidence references",
+    "criterion references are included in the task-level aggregate",
+    "all criteria are MET on completed tasks",
+    "required approval is APPROVED on completed tasks",
+    "NOT_REQUIRED approval status is consistent when approval is not required"
+  ],
+  "limitations": [
+    "Validator confirms criterion references roll up to the task-level evidence list, but reviewers must judge whether evidence genuinely proves each criterion.",
+    "Cross-record referential integrity is not validated; evidence IDs and references are not fetched and resolved against a canonical registry.",
+    "Human review remains necessary to ensure agent self-report is not described as independent verification.",
+    "External artifact URIs are not downloaded or hashed offline.",
+    "Runner has not yet been executed on the user's Windows machine.",
+    "MCP transport naming was aligned to the 2026-07-28 specification; vendor-specific transports still require case-by-case compatibility verification."
+  ],
+  "cost_note": "No GitHub Actions, paid API, or external API was used for this validation.",
+  "mcp_transport_alignment": {
+    "standard_transports": [
+      "STDIO",
+      "STREAMABLE_HTTP"
+    ],
+    "legacy_transport": "SSE_LEGACY",
+    "custom_transport": "CUSTOM requires custom_transport_name",
+    "supported_protocol_versions_required": true,
+    "source": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports"
+  },
+  "source_integrity": {
+    "files_checked": 15,
+    "git_blob_hash_matches": 15,
+    "byte_identical": true
+  },
+  "contract_version": "0.1.0",
+  "canonical_path": "contracts/v0.1.0/",
+  "adopted_on": "2026-11-22",
+  "adoption": {
+    "approved_by": "Human operator",
+    "approval_record": "operations/2026-11-22-decision-adopt-shared-record-contract-v0.1.0.md",
+    "note": "Human approval to proceed after the adoption request in the AG-S conversation."
+  },
+  "release_note": "Canonical release copied from the validated draft package. JSON Schema $id values and validator package paths were changed to the canonical versioned location. A post-publication parity check confirmed all seven schemas have identical rules after normalizing $id, and all seven examples plus the fixture are byte-identical to the validated draft source.",
+  "formal_validation_execution_target": "contracts/draft-0.1.0/",
+  "release_equivalence_check": {
+    "schemas_checked": 7,
+    "schemas_with_identical_rules_after_normalizing_id": 7,
+    "examples_checked": 7,
+    "examples_byte_identical": 7,
+    "artifact_fixture_byte_identical": true,
+    "requirements_byte_identical": true,
+    "validator_diff": "Only package path references changed from contracts/draft-0.1.0 to contracts/v0.1.0."
+  }
+}

@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <title>AG-S Shared-Record Contracts &amp; MCP Registry</title>
+  <desc>Page 03 of the AntiGravity System Visual Atlas. Contract governance, canonical record structures, MCP transport registry, and restricted Stage E adapter design.</desc>
+  <defs>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#55A6FF"/></marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#45D6A0"/></marker>
+    <marker id="arrow-muted" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#64748B"/></marker>
+    <marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#F2A65A"/></marker>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <g id="background">
+    <rect x="0" y="0" width="1440" height="900" fill="#0B1120"/>
+    <rect x="0" y="0" width="1440" height="900" fill="none" stroke="#1E293B" stroke-width="2"/>
+  </g>
+
+  <!-- HEADER -->
+  <g id="header">
+    <text x="48" y="52" fill="#F1F5F9" font-size="29" font-weight="700" font-family="Inter, Arial, sans-serif">AG-S Shared-Record Contracts &amp; MCP Registry</text>
+    <text x="49" y="81" fill="#94A3B8" font-size="14" font-family="Inter, Arial, sans-serif">STATELESS DATA GOVERNANCE · JSON SCHEMA DRAFT 2020-12 · TRANSPORT BASELINE</text>
+    <rect x="1202" y="35" width="192" height="34" rx="7" fill="#142A27" stroke="#287A60" stroke-width="1"/>
+    <circle cx="1220" cy="52" r="5" fill="#45D6A0"/>
+    <text x="1233" y="57" fill="#73E2B8" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">PAGE 03 · DATA &amp; CONTRACTS</text>
+    <line x1="40" y1="126" x2="1400" y2="126" stroke="#263449" stroke-width="1"/>
+    <text x="49" y="108" fill="#64748B" font-size="10" font-family="Inter, Arial, sans-serif">CONTRACT GOVERNANCE → CANONICAL RECORDS → RESTRICTED MCP ADAPTER</text>
+  </g>
+
+  <!-- COLUMN 01: CONTRACT GOVERNANCE -->
+  <g id="contract-governance-column">
+    <rect x="40" y="151" width="350" height="620" rx="12" fill="#111C2E" stroke="#334155" stroke-width="1.5"/>
+    <text x="60" y="183" fill="#E2E8F0" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif">01 / CONTRACT GOVERNANCE</text>
+    <text x="60" y="205" fill="#94A3B8" font-size="11" font-family="Inter, Arial, sans-serif">contracts/v0.1.0/ · ADOPTION &amp; VALIDATION</text>
+
+    <g id="adopted-decision-card">
+      <rect x="60" y="231" width="310" height="132" rx="8" fill="#172B2B" stroke="#45A88B" stroke-width="1.2"/>
+      <text x="77" y="256" fill="#73E2B8" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Adopted Decision</text>
+      <rect x="249" y="239" width="105" height="22" rx="5" fill="#1E5746"/>
+      <text x="258" y="254" fill="#73E2B8" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">ADOPTED v0.1.0</text>
+      <text x="77" y="284" fill="#F1F5F9" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">AGS-DEC-2026-001</text>
+      <line x1="77" y1="298" x2="353" y2="298" stroke="#315B4E" stroke-width="1"/>
+      <text x="77" y="321" fill="#A7C8BC" font-size="10" font-family="Inter, Arial, sans-serif">Stateless file-based model</text>
+      <text x="77" y="342" fill="#A7C8BC" font-size="10" font-family="Inter, Arial, sans-serif">No active database service</text>
+    </g>
+
+    <g id="schema-validation-engine-card">
+      <rect x="60" y="382" width="310" height="225" rx="8" fill="#18283E" stroke="#477DB6" stroke-width="1.2"/>
+      <text x="77" y="408" fill="#8CC4FF" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Schema Validation Engine</text>
+      <text x="77" y="431" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">JSON Schema Draft 2020-12</text>
+      <line x1="77" y1="444" x2="353" y2="444" stroke="#3E5C7A" stroke-width="1"/>
+
+      <text x="77" y="472" fill="#C4D7F0" font-size="10" font-family="Inter, Arial, sans-serif">7 Canonical Schemas</text>
+      <rect x="294" y="455" width="59" height="22" rx="5" fill="#1E5746"/>
+      <text x="310" y="470" fill="#73E2B8" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">PASS</text>
+
+      <text x="77" y="514" fill="#C4D7F0" font-size="10" font-family="Inter, Arial, sans-serif">7 Reference Examples</text>
+      <rect x="294" y="497" width="59" height="22" rx="5" fill="#1E5746"/>
+      <text x="310" y="512" fill="#73E2B8" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">PASS</text>
+      <text x="77" y="533" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">Byte-identical</text>
+
+      <text x="77" y="565" fill="#C4D7F0" font-size="10" font-family="Inter, Arial, sans-serif">18 Negative Tests</text>
+      <rect x="294" y="548" width="59" height="22" rx="5" fill="#1E5746"/>
+      <text x="310" y="563" fill="#73E2B8" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">PASS</text>
+      <text x="77" y="584" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">Invalid inputs rejected</text>
+    </g>
+
+    <g id="historical-preservation-card">
+      <rect x="60" y="626" width="310" height="106" rx="8" fill="#20283A" stroke="#667A9B" stroke-width="1"/>
+      <text x="77" y="653" fill="#C4D7F0" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Historical Preservation</text>
+      <text x="77" y="681" fill="#94A3B8" font-size="10" font-family="Inter, Arial, sans-serif">contracts/draft-0.1.0/</text>
+      <text x="77" y="703" fill="#94A3B8" font-size="10" font-family="Inter, Arial, sans-serif">Retained immutable for audit</text>
+    </g>
+  </g>
+
+  <!-- COLUMN 02: CANONICAL RECORD STRUCTURES -->
+  <g id="canonical-records-column">
+    <rect x="415" y="151" width="600" height="620" rx="12" fill="#111C2E" stroke="#3A638D" stroke-width="1.5"/>
+    <text x="435" y="183" fill="#E2E8F0" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif">02 / CANONICAL RECORD STRUCTURES</text>
+    <text x="435" y="205" fill="#94A3B8" font-size="11" font-family="Inter, Arial, sans-serif">FILE ANATOMY · SHARED RECORD FORMATS · MCP BASELINE</text>
+
+    <!-- A: JSON task and acceptance -->
+    <g id="record-a-task-acceptance-json">
+      <rect x="435" y="231" width="560" height="190" rx="8" fill="#172B2B" stroke="#45A88B" stroke-width="1.2"/>
+      <circle cx="460" cy="256" r="13" fill="#1E5746"/>
+      <text x="455" y="260" fill="#73E2B8" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">A</text>
+      <text x="484" y="260" fill="#73E2B8" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Task &amp; Acceptance Schema</text>
+      <rect x="868" y="243" width="105" height="23" rx="5" fill="#1E5746"/>
+      <text x="882" y="259" fill="#73E2B8" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">STRICT JSON</text>
+      <text x="455" y="291" fill="#A7C8BC" font-size="10" font-family="Inter, Arial, sans-serif">Required canonical fields</text>
+
+      <rect x="455" y="306" width="250" height="31" rx="5" fill="#1A3732" stroke="#315B4E" stroke-width="0.8"/>
+      <text x="469" y="326" fill="#E2E8F0" font-size="11" font-family="Inter, Arial, sans-serif">task_id</text>
+      <rect x="718" y="306" width="255" height="31" rx="5" fill="#1A3732" stroke="#315B4E" stroke-width="0.8"/>
+      <text x="732" y="326" fill="#E2E8F0" font-size="11" font-family="Inter, Arial, sans-serif">project_scope</text>
+      <text x="855" y="326" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">Brainrot Farm</text>
+
+      <rect x="455" y="347" width="250" height="31" rx="5" fill="#1A3732" stroke="#315B4E" stroke-width="0.8"/>
+      <text x="469" y="367" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">criterion_evidence_refs</text>
+      <rect x="718" y="347" width="255" height="31" rx="5" fill="#1A3732" stroke="#315B4E" stroke-width="0.8"/>
+      <text x="732" y="367" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">approval_consistency</text>
+
+      <text x="455" y="402" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">Machine-validated structure · Explicit required properties</text>
+    </g>
+
+    <!-- B: Markdown decisions and handoffs -->
+    <g id="record-b-decisions-handoffs-markdown">
+      <rect x="435" y="441" width="560" height="105" rx="8" fill="#18283E" stroke="#477DB6" stroke-width="1.2"/>
+      <circle cx="460" cy="466" r="13" fill="#253A53"/>
+      <text x="455" y="470" fill="#8CC4FF" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">B</text>
+      <text x="484" y="470" fill="#8CC4FF" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Decisions &amp; Handoffs</text>
+      <rect x="855" y="453" width="118" height="23" rx="5" fill="#253A53"/>
+      <text x="869" y="469" fill="#8CC4FF" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">MARKDOWN</text>
+      <text x="455" y="502" fill="#E2E8F0" font-size="11" font-family="Inter, Arial, sans-serif">Human-readable records</text>
+      <text x="455" y="524" fill="#94A3B8" font-size="10" font-family="Inter, Arial, sans-serif">Kept in Markdown for git diff &amp; auditability</text>
+    </g>
+
+    <!-- C: MCP server registry -->
+    <g id="record-c-mcp-server-registry-json">
+      <rect x="435" y="566" width="560" height="181" rx="8" fill="#20283A" stroke="#667A9B" stroke-width="1.2"/>
+      <circle cx="460" cy="591" r="13" fill="#253A53"/>
+      <text x="455" y="595" fill="#C4D7F0" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">C</text>
+      <text x="484" y="595" fill="#C4D7F0" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">MCP Server Registry</text>
+      <rect x="855" y="578" width="118" height="23" rx="5" fill="#253A53"/>
+      <text x="869" y="594" fill="#8CC4FF" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">STRICT JSON</text>
+      <text x="455" y="618" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">Transport baseline · 2026-07-28</text>
+
+      <rect x="455" y="632" width="250" height="31" rx="5" fill="#172B2B" stroke="#315B4E" stroke-width="0.8"/>
+      <text x="469" y="652" fill="#E2E8F0" font-size="11" font-family="Inter, Arial, sans-serif">STDIO</text>
+      <rect x="613" y="638" width="83" height="19" rx="4" fill="#1E5746"/>
+      <text x="625" y="652" fill="#73E2B8" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">STANDARD</text>
+
+      <rect x="718" y="632" width="255" height="31" rx="5" fill="#172B2B" stroke="#315B4E" stroke-width="0.8"/>
+      <text x="732" y="652" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">Streamable HTTP</text>
+      <rect x="881" y="638" width="83" height="19" rx="4" fill="#1E5746"/>
+      <text x="893" y="652" fill="#73E2B8" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">STANDARD</text>
+
+      <rect x="455" y="672" width="250" height="31" rx="5" fill="#2B281E" stroke="#80613A" stroke-width="0.8"/>
+      <text x="469" y="692" fill="#E2E8F0" font-size="11" font-family="Inter, Arial, sans-serif">SSE</text>
+      <rect x="620" y="678" width="76" height="19" rx="4" fill="#624D2A"/>
+      <text x="638" y="692" fill="#FFD39A" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">LEGACY</text>
+
+      <rect x="718" y="672" width="255" height="31" rx="5" fill="#18283E" stroke="#3E5C7A" stroke-width="0.8"/>
+      <text x="732" y="692" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">Custom Transport</text>
+      <rect x="867" y="678" width="97" height="19" rx="4" fill="#253A53"/>
+      <text x="876" y="692" fill="#8CC4FF" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">NAMED REQUIRED</text>
+
+      <text x="455" y="728" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">Transport choice is explicit and recorded in the registry</text>
+    </g>
+  </g>
+
+  <!-- COLUMN 03: STAGE E ADAPTER DESIGN -->
+  <g id="stage-e-adapter-column">
+    <rect x="1040" y="151" width="360" height="620" rx="12" fill="#111C2E" stroke="#3E806F" stroke-width="1.5"/>
+    <text x="1060" y="183" fill="#E2E8F0" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif">03 / STAGE E ADAPTER</text>
+    <text x="1060" y="205" fill="#94A3B8" font-size="11" font-family="Inter, Arial, sans-serif">FIRST CONNECTOR · RESTRICTED CAPABILITIES</text>
+
+    <g id="stage-e-candidate-adapter-card">
+      <rect x="1060" y="231" width="320" height="119" rx="8" fill="#172B2B" stroke="#45A88B" stroke-width="1.2"/>
+      <text x="1078" y="258" fill="#73E2B8" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Stage E Candidate Adapter</text>
+      <text x="1078" y="289" fill="#F1F5F9" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Official GitHub MCP Server</text>
+      <text x="1078" y="312" fill="#A7C8BC" font-size="11" font-family="Inter, Arial, sans-serif">Version v2.2.0</text>
+      <rect x="1078" y="324" width="110" height="18" rx="4" fill="#1E5746"/>
+      <text x="1090" y="337" fill="#73E2B8" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">CANDIDATE</text>
+    </g>
+
+    <g id="strict-capability-restriction-card">
+      <rect x="1060" y="370" width="320" height="176" rx="8" fill="#18283E" stroke="#477DB6" stroke-width="1.2"/>
+      <text x="1078" y="397" fill="#8CC4FF" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Strict Capability Restriction</text>
+      <line x1="1078" y1="410" x2="1362" y2="410" stroke="#3E5C7A" stroke-width="1"/>
+
+      <text x="1078" y="436" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">ALLOWED TOOL</text>
+      <rect x="1078" y="445" width="284" height="29" rx="5" fill="#202F44" stroke="#3E5C7A" stroke-width="0.8"/>
+      <text x="1091" y="464" fill="#C4D7F0" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">get_file_contents</text>
+      <rect x="1282" y="450" width="68" height="19" rx="4" fill="#253A53"/>
+      <text x="1295" y="464" fill="#8CC4FF" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">ONLY</text>
+
+      <text x="1078" y="497" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">SERVER MODE</text>
+      <text x="1190" y="497" fill="#73E2B8" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">READ-ONLY</text>
+
+      <text x="1078" y="524" fill="#94A3B8" font-size="9" font-family="Inter, Arial, sans-serif">AUTH</text>
+      <text x="1190" y="524" fill="#C4D7F0" font-size="10" font-family="Inter, Arial, sans-serif">Scoped Read-Only PAT</text>
+    </g>
+
+    <g id="host-compatibility-matrix-card">
+      <rect x="1060" y="566" width="320" height="181" rx="8" fill="#20283A" stroke="#667A9B" stroke-width="1.2"/>
+      <text x="1078" y="593" fill="#C4D7F0" font-size="12" font-weight="700" font-family="Inter, Arial, sans-serif">Host Compatibility Matrix</text>
+      <rect x="1078" y="608" width="284" height="28" rx="5" fill="#2B2027" stroke="#8B4C5B" stroke-width="0.8"/>
+      <text x="1090" y="626" fill="#F0A3B2" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">NO CROSS-HOST INHERITANCE</text>
+
+      <text x="1078" y="660" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">Claude Desktop</text>
+      <text x="1190" y="660" fill="#F2A65A" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">≠</text>
+      <text x="1210" y="660" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">Claude Code</text>
+
+      <text x="1078" y="687" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">Codex Desktop</text>
+      <text x="1190" y="687" fill="#F2A65A" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">≠</text>
+      <text x="1210" y="687" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">Codex CLI</text>
+
+      <text x="1078" y="714" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">Gemini Web</text>
+      <text x="1190" y="714" fill="#F2A65A" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">≠</text>
+      <text x="1210" y="714" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">Gemini CLI</text>
+
+      <text x="1078" y="735" fill="#94A3B8" font-size="8" font-family="Inter, Arial, sans-serif">Each host requires its own explicit configuration</text>
+    </g>
+  </g>
+
+  <!-- CONNECTOR: VALIDATION TO CANONICAL STRUCTURES -->
+  <g id="flow-validation-to-record-structures">
+    <line x1="390" y1="482" x2="415" y2="482" stroke="#55A6FF" stroke-width="2" marker-end="url(#arrow-blue)"/>
+    <text x="391" y="468" fill="#8CC4FF" font-size="7" font-family="Inter, Arial, sans-serif">VALIDATED</text>
+  </g>
+
+  <!-- CONNECTOR: MCP REGISTRY TO RESTRICTED ADAPTER -->
+  <g id="flow-registry-to-stage-e-adapter">
+    <line x1="1015" y1="655" x2="1040" y2="655" stroke="#45D6A0" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+    <text x="1017" y="641" fill="#73E2B8" font-size="7" font-family="Inter, Arial, sans-serif">BOUND</text>
+  </g>
+
+  <!-- FOOTER LEGEND -->
+  <g id="legend">
+    <line x1="40" y1="798" x2="1400" y2="798" stroke="#263449" stroke-width="1"/>
+    <text x="48" y="829" fill="#64748B" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">CONTRACT LEGEND</text>
+
+    <rect x="160" y="814" width="58" height="21" rx="4" fill="#1E5746"/>
+    <text x="169" y="828" fill="#73E2B8" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">ADOPTED</text>
+    <text x="226" y="829" fill="#94A3B8" font-size="10" font-family="Inter, Arial, sans-serif">Accepted contract baseline</text>
+
+    <rect x="445" y="814" width="48" height="21" rx="4" fill="#1E5746"/>
+    <text x="455" y="828" fill="#73E2B8" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">PASS</text>
+    <text x="501" y="829" fill="#94A3B8" font-size="10" font-family="Inter, Arial, sans-serif">Validation succeeded</text>
+
+    <rect x="692" y="814" width="55" height="21" rx="4" fill="#624D2A"/>
+    <text x="701" y="828" fill="#FFD39A" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">LEGACY</text>
+    <text x="755" y="829" fill="#94A3B8" font-size="10" font-family="Inter, Arial, sans-serif">Retained compatibility</text>
+
+    <rect x="950" y="814" width="57" height="21" rx="4" fill="#253A53"/>
+    <text x="958" y="828" fill="#8CC4FF" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">STRICT</text>
+    <text x="1015" y="829" fill="#94A3B8" font-size="10" font-family="Inter, Arial, sans-serif">Explicit schema / capability boundary</text>
+
+    <text x="48" y="868" fill="#475569" font-size="10" font-family="Inter, Arial, sans-serif">AG-S v0.1.0 · Stateless shared-record model · JSON Schema Draft 2020-12 · Explicit MCP transport and capability registration.</text>
+    <text x="1390" y="868" text-anchor="end" fill="#475569" font-size="10" font-family="Inter, Arial, sans-serif">ATLAS VISUAL · PAGE 03</text>
+  </g>
+</svg>
+

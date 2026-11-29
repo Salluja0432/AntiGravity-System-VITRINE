@@ -1,0 +1,1020 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1440"
+     height="900"
+     viewBox="0 0 1440 900">
+
+  <title>AntiGravity System — Federated AI Architecture</title>
+  <desc>
+    Arquitetura federada do AG-S: clientes de IA isolados,
+    adaptadores e governança, handoffs com revisão humana,
+    fontes canônicas e projetos suportados.
+  </desc>
+
+  <defs>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10"
+            refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#55A6FF"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10"
+            refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#45D6A0"/>
+    </marker>
+    <marker id="arrow-muted" markerWidth="10" markerHeight="10"
+            refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#64748B"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="10" markerHeight="10"
+            refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#F2A65A"/>
+    </marker>
+  </defs>
+
+  <!-- ====================================================== -->
+  <!-- BACKGROUND                                             -->
+  <!-- ====================================================== -->
+
+  <g id="background">
+    <rect x="0" y="0" width="1440" height="900" fill="#0B1120"/>
+    <rect x="0" y="0" width="1440" height="900"
+          fill="none" stroke="#1E293B" stroke-width="2"/>
+
+    <line x1="40" y1="126" x2="1400" y2="126"
+          stroke="#263449" stroke-width="1"/>
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- HEADER                                                 -->
+  <!-- ====================================================== -->
+
+  <g id="header">
+    <text x="48" y="52"
+          fill="#F1F5F9"
+          font-size="29"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      AntiGravity System
+    </text>
+
+    <text x="49" y="81"
+          fill="#94A3B8"
+          font-size="14"
+          font-family="Inter, Arial, sans-serif">
+      FEDERATED AI GOVERNANCE &amp; COORDINATION ARCHITECTURE
+    </text>
+
+    <rect x="1210" y="35" width="184" height="34" rx="7"
+          fill="#142A27" stroke="#287A60" stroke-width="1"/>
+
+    <circle cx="1228" cy="52" r="5" fill="#45D6A0"/>
+
+    <text x="1241" y="57"
+          fill="#73E2B8"
+          font-size="12"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      ARCHITECTURE v0.2.0
+    </text>
+
+    <text x="49" y="108"
+          fill="#64748B"
+          font-size="11"
+          font-family="Inter, Arial, sans-serif">
+      HUMAN AUTHORITY FINAL · ISOLATED HOSTS · EXPLICIT PERMISSIONS · PROJECT-AGNOSTIC CORE
+    </text>
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- COLUMN 1: AI CLIENTS                                   -->
+  <!-- ====================================================== -->
+
+  <g id="clients-column">
+
+    <rect x="40" y="151" width="300" height="620" rx="12"
+          fill="#111C2E" stroke="#334155" stroke-width="1.5"/>
+
+    <text x="60" y="183"
+          fill="#E2E8F0"
+          font-size="16"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      01 / AI CLIENTS
+    </text>
+
+    <text x="60" y="205"
+          fill="#94A3B8"
+          font-size="11"
+          font-family="Inter, Arial, sans-serif">
+      ISOLATED EXECUTION HOSTS
+    </text>
+
+    <!-- Antigravity -->
+
+    <g id="client-antigravity">
+      <rect x="60" y="231" width="260" height="78" rx="8"
+            fill="#18283E" stroke="#477DB6" stroke-width="1.2"/>
+
+      <circle cx="84" cy="258" r="10" fill="#55A6FF"/>
+
+      <text x="105" y="261"
+            fill="#F1F5F9"
+            font-size="15"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Antigravity
+      </text>
+
+      <text x="105" y="282"
+            fill="#94A3B8"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        AI development environment
+      </text>
+
+      <rect x="75" y="291" width="83" height="13" rx="4"
+            fill="#253A53"/>
+      <text x="83" y="301"
+            fill="#8CC4FF"
+            font-size="8"
+            font-family="Inter, Arial, sans-serif">
+        HOST ISOLATED
+      </text>
+    </g>
+
+    <!-- Claude Desktop -->
+
+    <g id="client-claude">
+      <rect x="60" y="325" width="260" height="78" rx="8"
+            fill="#18283E" stroke="#477DB6" stroke-width="1.2"/>
+
+      <circle cx="84" cy="352" r="10" fill="#E6A16D"/>
+
+      <text x="105" y="355"
+            fill="#F1F5F9"
+            font-size="15"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Claude Desktop
+      </text>
+
+      <text x="105" y="376"
+            fill="#94A3B8"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        Desktop agent environment
+      </text>
+
+      <rect x="75" y="385" width="83" height="13" rx="4"
+            fill="#253A53"/>
+      <text x="83" y="395"
+            fill="#8CC4FF"
+            font-size="8"
+            font-family="Inter, Arial, sans-serif">
+        HOST ISOLATED
+      </text>
+    </g>
+
+    <!-- Codex -->
+
+    <g id="client-codex">
+      <rect x="60" y="419" width="260" height="78" rx="8"
+            fill="#18283E" stroke="#477DB6" stroke-width="1.2"/>
+
+      <circle cx="84" cy="446" r="10" fill="#45D6A0"/>
+
+      <text x="105" y="449"
+            fill="#F1F5F9"
+            font-size="15"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Codex
+      </text>
+
+      <text x="105" y="470"
+            fill="#94A3B8"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        Code execution / development
+      </text>
+
+      <rect x="75" y="479" width="83" height="13" rx="4"
+            fill="#253A53"/>
+      <text x="83" y="489"
+            fill="#8CC4FF"
+            font-size="8"
+            font-family="Inter, Arial, sans-serif">
+        HOST ISOLATED
+      </text>
+    </g>
+
+    <!-- VS Code -->
+
+    <g id="client-vscode">
+      <rect x="60" y="513" width="260" height="78" rx="8"
+            fill="#18283E" stroke="#477DB6" stroke-width="1.2"/>
+
+      <circle cx="84" cy="540" r="10" fill="#3B9CEB"/>
+
+      <text x="105" y="543"
+            fill="#F1F5F9"
+            font-size="15"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        VS Code
+      </text>
+
+      <text x="105" y="564"
+            fill="#94A3B8"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        Local editor / extensions
+      </text>
+
+      <rect x="75" y="573" width="83" height="13" rx="4"
+            fill="#253A53"/>
+      <text x="83" y="583"
+            fill="#8CC4FF"
+            font-size="8"
+            font-family="Inter, Arial, sans-serif">
+        HOST ISOLATED
+      </text>
+    </g>
+
+    <!-- Isolation warning -->
+
+    <g id="client-isolation-note">
+      <rect x="60" y="620" width="260" height="117" rx="8"
+            fill="#251E1A" stroke="#8B6539" stroke-width="1"/>
+
+      <text x="76" y="646"
+            fill="#F2B66D"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        ISOLATION BOUNDARY
+      </text>
+
+      <text x="76" y="670"
+            fill="#D6C4AE"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        No automatic shared memory
+      </text>
+
+      <text x="76" y="690"
+            fill="#D6C4AE"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        or shared MCP configuration.
+      </text>
+
+      <text x="76" y="716"
+            fill="#F2B66D"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        EXPLICIT CONNECTION REQUIRED
+      </text>
+    </g>
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- COLUMN 2: ADAPTERS AND GOVERNANCE                       -->
+  <!-- ====================================================== -->
+
+  <g id="governance-column">
+
+    <rect x="365" y="151" width="330" height="620" rx="12"
+          fill="#111C2E" stroke="#3A638D" stroke-width="1.5"/>
+
+    <text x="385" y="183"
+          fill="#E2E8F0"
+          font-size="16"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      02 / AG-S GOVERNANCE
+    </text>
+
+    <text x="385" y="205"
+          fill="#94A3B8"
+          font-size="11"
+          font-family="Inter, Arial, sans-serif">
+      ADAPTERS · SECURITY · POLICY ENFORCEMENT
+    </text>
+
+    <!-- AG-S Core -->
+
+    <g id="ags-core">
+      <rect x="385" y="231" width="290" height="91" rx="8"
+            fill="#172B43" stroke="#477DB6" stroke-width="1.3"/>
+
+      <text x="401" y="254"
+            fill="#8CC4FF"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        AG-S CORE
+      </text>
+
+      <text x="401" y="277"
+            fill="#E2E8F0"
+            font-size="13"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Federated Governance Layer
+      </text>
+
+      <text x="401" y="300"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Rules · Agents · Tools · Protocols · Versions
+      </text>
+    </g>
+
+    <!-- Read only -->
+
+    <g id="policy-read-only">
+      <rect x="385" y="339" width="290" height="65" rx="8"
+            fill="#142A27" stroke="#287A60" stroke-width="1"/>
+
+      <rect x="400" y="352" width="91" height="23" rx="5"
+            fill="#1E5746"/>
+
+      <text x="410" y="368"
+            fill="#73E2B8"
+            font-size="11"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        READ_ONLY
+      </text>
+
+      <text x="503" y="367"
+            fill="#E2E8F0"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Default permission
+      </text>
+
+      <text x="401" y="391"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Reads allowed · Writes denied by default
+      </text>
+    </g>
+
+    <!-- Human approval -->
+
+    <g id="policy-human-approval">
+      <rect x="385" y="420" width="290" height="93" rx="8"
+            fill="#2B241C" stroke="#A9783F" stroke-width="1"/>
+
+      <text x="401" y="444"
+            fill="#F2B66D"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        HUMAN APPROVAL GATE
+      </text>
+
+      <text x="401" y="466"
+            fill="#E2E8F0"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        MCP Ask / explicit authorization
+      </text>
+
+      <rect x="401" y="478" width="116" height="22" rx="5"
+            fill="#624322"/>
+
+      <text x="411" y="493"
+            fill="#FFD39A"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        WRITE_APPROVED
+      </text>
+
+      <text x="527" y="493"
+            fill="#C9B69E"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        Scoped only
+      </text>
+    </g>
+
+    <!-- Contracts -->
+
+    <g id="policy-json-contracts">
+      <rect x="385" y="529" width="290" height="68" rx="8"
+            fill="#19263A" stroke="#536B8B" stroke-width="1"/>
+
+      <text x="401" y="552"
+            fill="#C4D7F0"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        CONTRACTS / JSON
+      </text>
+
+      <text x="401" y="576"
+            fill="#94A3B8"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        Versioned schemas · v0.1.0
+      </text>
+    </g>
+
+    <!-- MCP registry -->
+
+    <g id="mcp-registry">
+      <rect x="385" y="613" width="290" height="68" rx="8"
+            fill="#19263A" stroke="#536B8B" stroke-width="1"/>
+
+      <text x="401" y="636"
+            fill="#C4D7F0"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        MCP REGISTRY
+      </text>
+
+      <text x="401" y="660"
+            fill="#94A3B8"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        STDIO / Streamable HTTP
+      </text>
+    </g>
+
+    <!-- Governance footer -->
+
+    <g id="governance-authority">
+      <rect x="385" y="697" width="290" height="40" rx="6"
+            fill="#202A3B"/>
+
+      <circle cx="402" cy="717" r="5" fill="#F2A65A"/>
+
+      <text x="416" y="721"
+            fill="#E2E8F0"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        HUMAN AUTHORITY IS FINAL
+      </text>
+    </g>
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- COLUMN 3: HANDOFF AND REVIEW                            -->
+  <!-- ====================================================== -->
+
+  <g id="handoff-column">
+
+    <rect x="720" y="151" width="300" height="620" rx="12"
+          fill="#111C2E" stroke="#8A6840" stroke-width="1.5"/>
+
+    <text x="740" y="183"
+          fill="#E2E8F0"
+          font-size="16"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      03 / HANDOFF INBOX
+    </text>
+
+    <text x="740" y="205"
+          fill="#94A3B8"
+          font-size="11"
+          font-family="Inter, Arial, sans-serif">
+      PROPOSAL · REVIEW · PROMOTION
+    </text>
+
+    <!-- Inbox -->
+
+    <g id="handoff-inbox">
+      <rect x="740" y="231" width="260" height="88" rx="8"
+            fill="#29251E" stroke="#A9783F" stroke-width="1"/>
+
+      <text x="758" y="256"
+            fill="#F2B66D"
+            font-size="13"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        PROPOSAL INBOX
+      </text>
+
+      <text x="758" y="280"
+            fill="#E2E8F0"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        Agent-submitted handoffs
+      </text>
+
+      <text x="758" y="299"
+            fill="#B7A58F"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Changes are proposals, not commits
+      </text>
+    </g>
+
+    <!-- Review process -->
+
+    <g id="handoff-review">
+      <rect x="740" y="337" width="260" height="110" rx="8"
+            fill="#1C2637" stroke="#64748B" stroke-width="1"/>
+
+      <text x="758" y="361"
+            fill="#CBD5E1"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        INDEPENDENT REVIEW
+      </text>
+
+      <text x="758" y="386"
+            fill="#94A3B8"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        • Scope and contract validation
+      </text>
+
+      <text x="758" y="406"
+            fill="#94A3B8"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        • Evidence and impact assessment
+      </text>
+
+      <text x="758" y="426"
+            fill="#94A3B8"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        • Human decision required
+      </text>
+    </g>
+
+    <!-- Gate stage E -->
+
+    <g id="handoff-gate-stage-e">
+      <rect x="740" y="465" width="260" height="84" rx="8"
+            fill="#142A27" stroke="#287A60" stroke-width="1.2"/>
+
+      <text x="758" y="489"
+            fill="#73E2B8"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        GATE STAGE E
+      </text>
+
+      <text x="758" y="512"
+            fill="#E2E8F0"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        Approval / promotion checkpoint
+      </text>
+
+      <rect x="758" y="522" width="48" height="18" rx="4"
+            fill="#1E5746"/>
+
+      <text x="770" y="535"
+            fill="#73E2B8"
+            font-size="10"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        PASS
+      </text>
+
+      <text x="817" y="535"
+            fill="#94A3B8"
+            font-size="9"
+            font-family="Inter, Arial, sans-serif">
+        Approved only
+      </text>
+    </g>
+
+    <!-- Rejection route -->
+
+    <g id="handoff-rejection">
+      <rect x="740" y="567" width="260" height="62" rx="8"
+            fill="#2B2027" stroke="#8B4C5B" stroke-width="1"/>
+
+      <text x="758" y="591"
+            fill="#F0A3B2"
+            font-size="11"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        REJECT / RETURN
+      </text>
+
+      <text x="758" y="612"
+            fill="#C9AAB2"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Revision required · No promotion
+      </text>
+    </g>
+
+    <!-- Flow note -->
+
+    <g id="handoff-flow-note">
+      <rect x="740" y="647" width="260" height="90" rx="8"
+            fill="#202A3B"/>
+
+      <text x="758" y="672"
+            fill="#CBD5E1"
+            font-size="11"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        CONTROLLED LIFECYCLE
+      </text>
+
+      <text x="758" y="696"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Briefing → Execution → Review
+      </text>
+
+      <text x="758" y="716"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        → Approval → Promotion
+      </text>
+    </g>
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- COLUMN 4: CANONICAL SOURCES AND PROJECTS                -->
+  <!-- ====================================================== -->
+
+  <g id="sources-column">
+
+    <rect x="1045" y="151" width="355" height="620" rx="12"
+          fill="#111C2E" stroke="#3E806F" stroke-width="1.5"/>
+
+    <text x="1065" y="183"
+          fill="#E2E8F0"
+          font-size="16"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      04 / SOURCES &amp; PROJECTS
+    </text>
+
+    <text x="1065" y="205"
+          fill="#94A3B8"
+          font-size="11"
+          font-family="Inter, Arial, sans-serif">
+      CANONICAL RECORDS · SNAPSHOTS · PROFILES
+    </text>
+
+    <!-- GitHub canonical -->
+
+    <g id="source-github">
+      <rect x="1065" y="231" width="315" height="142" rx="8"
+            fill="#172B2B" stroke="#45A88B" stroke-width="1.3"/>
+
+      <circle cx="1088" cy="255" r="9" fill="#45D6A0"/>
+
+      <text x="1107" y="260"
+            fill="#73E2B8"
+            font-size="13"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        GITHUB · CANONICAL
+      </text>
+
+      <text x="1082" y="291"
+            fill="#F1F5F9"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Salluja0432/AntiGravity-System
+      </text>
+
+      <text x="1082" y="317"
+            fill="#A7C8BC"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        Private repository
+      </text>
+
+      <text x="1082" y="340"
+            fill="#A7C8BC"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Governance · Decisions · Operations/
+      </text>
+
+      <rect x="1082" y="348" width="111" height="17" rx="4"
+            fill="#1E5746"/>
+
+      <text x="1091" y="360"
+            fill="#73E2B8"
+            font-size="9"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        SOURCE OF TRUTH
+      </text>
+    </g>
+
+    <!-- Dropbox snapshot -->
+
+    <g id="source-dropbox">
+      <rect x="1065" y="397" width="315" height="111" rx="8"
+            fill="#1C2637" stroke="#526B8B" stroke-width="1"/>
+
+      <circle cx="1088" cy="422" r="9" fill="#55A6FF"/>
+
+      <text x="1107" y="427"
+            fill="#8CC4FF"
+            font-size="13"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        DROPBOX SNAPSHOT
+      </text>
+
+      <text x="1082" y="456"
+            fill="#E2E8F0"
+            font-size="11"
+            font-family="Inter, Arial, sans-serif">
+        Local workspace copy
+      </text>
+
+      <text x="1082" y="477"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        AG-S Workspace v0.2.0
+      </text>
+
+      <rect x="1082" y="484" width="92" height="17" rx="4"
+            fill="#253A53"/>
+
+      <text x="1090" y="496"
+            fill="#8CC4FF"
+            font-size="9"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        READ-ONLY COPY
+      </text>
+    </g>
+
+    <!-- Project profile -->
+
+    <g id="source-project-profile">
+      <rect x="1065" y="532" width="315" height="77" rx="8"
+            fill="#20283A" stroke="#667A9B" stroke-width="1"/>
+
+      <text x="1082" y="555"
+            fill="#C4D7F0"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        PROJECT PROFILES
+      </text>
+
+      <text x="1082" y="578"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Project-specific context and rules
+      </text>
+
+      <text x="1082" y="596"
+            fill="#94A3B8"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Reusable across independent projects
+      </text>
+    </g>
+
+    <!-- Brainrot Farm -->
+
+    <g id="project-brainrot-farm">
+      <rect x="1065" y="633" width="315" height="104" rx="8"
+            fill="#28251E" stroke="#A9783F" stroke-width="1.2"/>
+
+      <text x="1082" y="658"
+            fill="#F2B66D"
+            font-size="12"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        SUPPORTED PROJECT
+      </text>
+
+      <text x="1082" y="684"
+            fill="#F1F5F9"
+            font-size="14"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        Brainrot Farm
+      </text>
+
+      <text x="1082" y="705"
+            fill="#C9B69E"
+            font-size="10"
+            font-family="Inter, Arial, sans-serif">
+        Roblox · Independent project repository
+      </text>
+
+      <text x="1082" y="725"
+            fill="#F2B66D"
+            font-size="9"
+            font-weight="700"
+            font-family="Inter, Arial, sans-serif">
+        CONSUMES AG-S GOVERNANCE
+      </text>
+    </g>
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- CONNECTORS: CLIENTS TO GOVERNANCE                      -->
+  <!-- ====================================================== -->
+
+  <g id="connectors-clients-governance">
+
+    <line x1="340" y1="270" x2="365" y2="270"
+          stroke="#55A6FF" stroke-width="2"
+          marker-end="url(#arrow-blue)"/>
+
+    <line x1="340" y1="364" x2="365" y2="364"
+          stroke="#55A6FF" stroke-width="2"
+          marker-end="url(#arrow-blue)"/>
+
+    <line x1="340" y1="458" x2="365" y2="458"
+          stroke="#55A6FF" stroke-width="2"
+          marker-end="url(#arrow-blue)"/>
+
+    <line x1="340" y1="552" x2="365" y2="552"
+          stroke="#55A6FF" stroke-width="2"
+          marker-end="url(#arrow-blue)"/>
+
+    <text x="345" y="247"
+          fill="#8CC4FF"
+          font-size="8"
+          font-family="Inter, Arial, sans-serif">
+      REQUEST
+    </text>
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- CONNECTORS: GOVERNANCE TO HANDOFF                      -->
+  <!-- ====================================================== -->
+
+  <g id="connectors-governance-handoff">
+
+    <line x1="695" y1="270" x2="720" y2="270"
+          stroke="#55A6FF" stroke-width="2"
+          marker-end="url(#arrow-blue)"/>
+
+    <text x="696" y="247"
+          fill="#8CC4FF"
+          font-size="8"
+          font-family="Inter, Arial, sans-serif">
+      PROPOSE
+    </text>
+
+    <line x1="870" y1="319" x2="870" y2="337"
+          stroke="#F2A65A" stroke-width="2"
+          marker-end="url(#arrow-orange)"/>
+
+    <line x1="870" y1="447" x2="870" y2="465"
+          stroke="#F2A65A" stroke-width="2"
+          marker-end="url(#arrow-orange)"/>
+
+    <line x1="870" y1="549" x2="870" y2="567"
+          stroke="#F2A65A" stroke-width="1.5"
+          stroke-dasharray="4 4"/>
+
+    <text x="884" y="560"
+          fill="#F0A3B2"
+          font-size="8"
+          font-family="Inter, Arial, sans-serif">
+      REJECT PATH
+    </text>
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- CONNECTORS: HANDOFF TO CANONICAL SOURCES               -->
+  <!-- ====================================================== -->
+
+  <g id="connectors-handoff-sources">
+
+    <line x1="1020" y1="270" x2="1045" y2="270"
+          stroke="#45D6A0" stroke-width="2.5"
+          marker-end="url(#arrow-green)"/>
+
+    <text x="1018" y="247"
+          fill="#73E2B8"
+          font-size="8"
+          font-family="Inter, Arial, sans-serif">
+      APPROVED
+    </text>
+
+    <line x1="1222" y1="373" x2="1222" y2="397"
+          stroke="#64748B" stroke-width="1.5"
+          stroke-dasharray="4 4"
+          marker-end="url(#arrow-muted)"/>
+
+    <text x="1233" y="389"
+          fill="#94A3B8"
+          font-size="8"
+          font-family="Inter, Arial, sans-serif">
+      SNAPSHOT
+    </text>
+
+    <line x1="1222" y1="508" x2="1222" y2="532"
+          stroke="#64748B" stroke-width="1.5"
+          marker-end="url(#arrow-muted)"/>
+
+    <line x1="1222" y1="609" x2="1222" y2="633"
+          stroke="#F2A65A" stroke-width="1.5"
+          marker-end="url(#arrow-orange)"/>
+  </g>
+
+  <!-- ====================================================== -->
+  <!-- BOTTOM FLOW LEGEND                                     -->
+  <!-- ====================================================== -->
+
+  <g id="legend">
+
+    <line x1="40" y1="798" x2="1400" y2="798"
+          stroke="#263449" stroke-width="1"/>
+
+    <text x="48" y="829"
+          fill="#64748B"
+          font-size="10"
+          font-weight="700"
+          font-family="Inter, Arial, sans-serif">
+      FLOW LEGEND
+    </text>
+
+    <line x1="160" y1="825" x2="199" y2="825"
+          stroke="#55A6FF" stroke-width="2"
+          marker-end="url(#arrow-blue)"/>
+
+    <text x="210" y="829"
+          fill="#94A3B8"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      Agent request / proposal
+    </text>
+
+    <line x1="390" y1="825" x2="429" y2="825"
+          stroke="#F2A65A" stroke-width="2"
+          marker-end="url(#arrow-orange)"/>
+
+    <text x="440" y="829"
+          fill="#94A3B8"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      Human review / approval gate
+    </text>
+
+    <line x1="665" y1="825" x2="704" y2="825"
+          stroke="#45D6A0" stroke-width="2"
+          marker-end="url(#arrow-green)"/>
+
+    <text x="715" y="829"
+          fill="#94A3B8"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      Approved promotion
+    </text>
+
+    <line x1="900" y1="825" x2="939" y2="825"
+          stroke="#64748B" stroke-width="1.5"
+          stroke-dasharray="4 4"
+          marker-end="url(#arrow-muted)"/>
+
+    <text x="950" y="829"
+          fill="#94A3B8"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      Snapshot / read-only relationship
+    </text>
+
+    <text x="48" y="868"
+          fill="#475569"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      AG-S v0.2.0 · Federated infrastructure · Brainrot Farm is a supported project, not part of AG-S Core.
+    </text>
+
+    <text x="1390" y="868"
+          text-anchor="end"
+          fill="#475569"
+          font-size="10"
+          font-family="Inter, Arial, sans-serif">
+      SYSTEM ARCHITECTURE
+    </text>
+  </g>
+
+</svg>
+
