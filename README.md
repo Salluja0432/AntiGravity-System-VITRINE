@@ -8,7 +8,7 @@ AG-S began during the development of an earlier software project with a practica
 
 That question led to an exploration of what different clients and tools actually make possible. The project gradually evolved into a proposed federated coordination system: a way to organize project context, tasks, handoffs, permissions, decisions, and evidence while each project keeps authority over its own code, data, and canonical records.
 
-AG-S is an early-stage project. Its integrated workflow has so far been exercised only in the author's local desktop environment. The canonical working repository is `Salluja0432/AntiGravity-System` (private); this repository is a curated public edition, not a mirror of the complete private workspace or a production-ready platform.
+AG-S is an early-stage project. Its integrated workflow has so far been exercised only in the author's local desktop environment. The complete canonical working environment is maintained separately and is not published here. This repository is a curated public edition, not a mirror of private working materials or a production-ready platform.
 
 ## What AG-S explores
 
