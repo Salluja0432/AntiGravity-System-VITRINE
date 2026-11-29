@@ -1,0 +1,50 @@
+name: Validate AG-S shared-record contract
+
+on:
+  push:
+    paths:
+      - "contracts/v0.1.0/**"
+      - ".github/workflows/validate-contracts.yml"
+      - "docs/VALIDATION.md"
+  pull_request:
+    paths:
+      - "contracts/v0.1.0/**"
+      - ".github/workflows/validate-contracts.yml"
+      - "docs/VALIDATION.md"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  contract-validation:
+    name: JSON Schema, examples, semantic rules, and negative cases
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: contracts/v0.1.0/requirements.txt
+
+      - name: Install pinned validator dependency
+        run: python -m pip install -r contracts/v0.1.0/requirements.txt
+
+      - name: Run contract validation
+        shell: bash
+        run: |
+          set -o pipefail
+          python contracts/v0.1.0/validate_contracts.py | tee validation-output.json
+
+      - name: Preserve machine-readable validation output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ag-s-contract-validation
+          path: validation-output.json
+          if-no-files-found: ignore
+          retention-days: 30
