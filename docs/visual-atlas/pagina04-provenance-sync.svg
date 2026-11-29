@@ -40,7 +40,7 @@
       <line x1="77" y1="298" x2="353" y2="298" stroke="#315B4E" stroke-width="1"/>
       <text x="77" y="322" fill="#A7C8BC" font-size="10" font-family="Inter, Arial, sans-serif">Owns canonical governance records:</text>
       <text x="77" y="344" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">contracts/v0.1.0/</text>
-      <text x="77" y="362" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">operations/ · decisions/</text>
+      <text x="77" y="362" fill="#E2E8F0" font-size="10" font-family="Inter, Arial, sans-serif">audit-records/ · decision-records/</text>
       <text x="77" y="380" fill="#A7C8BC" font-size="10" font-family="Inter, Arial, sans-serif">Governance policies</text>
       <rect x="77" y="385" width="204" height="19" rx="4" fill="#1E5746"/>
       <text x="88" y="399" fill="#73E2B8" font-size="9" font-weight="700" font-family="Inter, Arial, sans-serif">CANONICAL SOURCE OF TRUTH</text>
